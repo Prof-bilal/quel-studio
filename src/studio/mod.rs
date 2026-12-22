@@ -47,7 +47,9 @@ pub use storyboard::{
     VisionAuditVerdict, VisualBible, build_final_assembly_ffmpeg_args, build_ken_burns_ffmpeg_args,
     detect_optional_remotion_skill,
 };
-pub use svg_render::{generate_local_brand_svg_image, render_svg_string_to_png};
+pub use svg_render::{
+    generate_local_brand_svg_image, render_svg_string_to_png, render_svg_string_to_png_exact,
+};
 
 pub use gemini_image::{
     ExtractedGeminiImage, NanoBananaModel, NanoBananaResult, build_nano_banana_request_body,

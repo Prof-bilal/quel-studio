@@ -186,8 +186,9 @@ async fn run_video(
     pack: &LaunchPack,
     out_dir: &Path,
 ) -> Result<(String, Vec<ThreadArtifact>)> {
-    let width = pack.width.unwrap_or(1280);
-    let height = pack.height.unwrap_or(720);
+    // H.264 with yuv420p needs even dimensions.
+    let width = (pack.width.unwrap_or(1280).max(2)) & !1;
+    let height = (pack.height.unwrap_or(720).max(2)) & !1;
     let fps = pack.fps.unwrap_or(30);
     let duration = pack.duration_secs.unwrap_or(4.0);
     let scenes = if pack.scenes.is_empty() {
@@ -223,7 +224,7 @@ async fn run_video(
         });
         let svg_path = frames_dir.join(format!("scene-{:02}.svg", idx + 1));
         std::fs::write(&svg_path, svg)?;
-        let res = crate::studio::render_svg_string_to_png(
+        let res = crate::studio::render_svg_string_to_png_exact(
             &std::fs::read_to_string(&svg_path)?,
             &frames_dir,
             &format!("scene-{:02}", idx + 1),

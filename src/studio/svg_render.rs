@@ -64,6 +64,24 @@ pub fn render_svg_string_to_png(
     out_dir: &Path,
     slug: &str,
 ) -> Result<NanoBananaResult> {
+    render_svg_string_to_png_scaled(svg_xml, out_dir, slug, 2.0)
+}
+
+/// Rasterize an SVG string at its native pixel size, so a 640x360 SVG becomes a 640x360 PNG.
+pub fn render_svg_string_to_png_exact(
+    svg_xml: &str,
+    out_dir: &Path,
+    slug: &str,
+) -> Result<NanoBananaResult> {
+    render_svg_string_to_png_scaled(svg_xml, out_dir, slug, 1.0)
+}
+
+fn render_svg_string_to_png_scaled(
+    svg_xml: &str,
+    out_dir: &Path,
+    slug: &str,
+    requested_scale: f32,
+) -> Result<NanoBananaResult> {
     if !has_svg_root(svg_xml) {
         bail!("SVG render failed: input must have a root <svg> element");
     }
@@ -85,7 +103,7 @@ pub fn render_svg_string_to_png(
     let src_w = size.width().max(1.0);
     let src_h = size.height().max(1.0);
     let max_scale = 2560.0 / src_w.max(src_h);
-    let scale = 2.0_f32.min(max_scale).max(0.0001);
+    let scale = requested_scale.min(max_scale).max(0.0001);
     let out_w = (src_w * scale).round().clamp(1.0, 2560.0) as u32;
     let out_h = (src_h * scale).round().clamp(1.0, 2560.0) as u32;
     let scale_x = out_w as f32 / src_w;
@@ -113,11 +131,16 @@ pub fn render_svg_string_to_png(
     std::fs::write(&png_path, &png_bytes)
         .with_context(|| format!("failed writing {}", png_path.display()))?;
 
+    let scale_note = if requested_scale <= 1.0 {
+        "native size"
+    } else {
+        "2× crisp vector raster"
+    };
     Ok(NanoBananaResult {
         path: png_path,
         model: "local/resvg-svg ($0 offline)".into(),
         caption: Some(format!(
-            "Rendered locally with resvg at {out_w}×{out_h} px (2× crisp vector raster, $0 offline). SVG source: `{}`",
+            "Rendered locally with resvg at {out_w}×{out_h} px ({scale_note}, $0 offline). SVG source: `{}`",
             svg_path.display()
         )),
         bytes_written: png_bytes.len(),
