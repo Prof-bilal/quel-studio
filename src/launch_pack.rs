@@ -3,7 +3,6 @@ use serde::{Deserialize, Serialize};
 use std::path::{Path, PathBuf};
 
 use crate::models::ThreadArtifact;
-use crate::studio::media_powers::{AspectPreset, ImageGenProvider};
 use crate::studio::{
     ThumbnailSpec, generate_brand_svg, generate_cloudflare_flux_image,
     generate_local_brand_svg_image, generate_pollinations_flux_image,
@@ -142,15 +141,6 @@ async fn run_image(
         }
         Err(err) => return Err(err),
     };
-    let _ = ImageGenProvider::LocalBrandSvg;
-    let _ = ThumbnailSpec {
-        title: pack.title.clone(),
-        subtitle: pack.subtitle.clone(),
-        badge: pack.badge.clone(),
-        width: 1,
-        height: 1,
-    };
-    let _ = AspectPreset::Landscape16x9;
     Ok((
         res.model.clone(),
         vec![artifact(&res, "image", &pack.title, out_dir)],
