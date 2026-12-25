@@ -1,3 +1,8 @@
+//! Local video engine ported from `quel-core/src/video`.
+//!
+//! This crate owns the full renderer (storyboard, capture, TTS, mix, encode).
+//! Do not replace these modules with the MCP client shim that lives in Quel.
+
 pub mod archetypes;
 pub mod audio_mix;
 pub mod avatar;

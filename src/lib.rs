@@ -1,10 +1,13 @@
+pub mod cli;
 pub mod http;
 pub mod launch_pack;
 pub mod mcp;
 pub mod models;
+pub mod process;
 pub mod runtime;
 pub mod skills;
 pub mod studio;
+pub mod tools;
 pub mod video;
 
 pub use studio::{
