@@ -1,0 +1,26 @@
+{
+  "acronyms": {
+    "RAM": "ram",
+    "MiB": "mebibytes",
+    "KiB": "kibibytes",
+    "GiB": "gibibytes",
+    "CLI": "C L I",
+    "MCP": "M C P",
+    "YAML": "yammel",
+    "SQLite": "sequel-lite",
+    "ASP.NET": "A S P dot net",
+    "ENOENT": "E-no-ent",
+    "API": "A P I",
+    "JSON": "jay-son",
+    "SVG": "S V G",
+    "PTY": "P T Y",
+    "ONNX": "on-ix",
+    "SSH": "S S H",
+    "AWS": "A W S"
+  },
+  "rules": {
+    "expand_semver": true,
+    "expand_decimals": true,
+    "strip_thousands_commas": true
+  }
+}

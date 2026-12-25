@@ -1,0 +1,15 @@
+{
+  "id": "x-launch",
+  "aspect": ["16:9", "4:5"],
+  "min_sec": 30,
+  "max_sec": 60,
+  "max_beat_sec": 5.5,
+  "hook_max_sec": 3.8,
+  "audio_policy": "vo_sfx",
+  "caption_default": true,
+  "style_default": "swiss-mono",
+  "safe_zones": { "top_pct": 6, "bottom_pct": 16, "left_pct": 5, "right_pct": 5 },
+  "slot_skeleton": ["title_hook", "sprawl_collapse_diagram", "captured_video_zoom", "live_tui_mockup", "metric_chart", "kinetic_cta"],
+  "allowed_primitives": ["title_hook", "full_bleed_hero", "sprawl_collapse_diagram", "captured_video_zoom", "captured_ui_zoom", "live_tui_mockup", "product_diagram", "metric_chart", "kinetic_cta", "kinetic_headline_caption", "stacked_deck", "svg_flow_draw", "tilted_stage_pan", "spotlight_modal", "cursor_action_toast", "split_feature", "three_card_bento", "mascot_beat"],
+  "banned_primitives": ["editorial_art", "stock_photo", "scorecard_5row"]
+}

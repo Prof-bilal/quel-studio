@@ -1,0 +1,41 @@
+{
+  "id": "informative",
+  "label": "Informative",
+  "description": "One idea per beat, numbered steps, clean annotations.",
+  "palette": {
+    "background": "#0A0F1A",
+    "surface": "#111A2B",
+    "primary": "#F1F5F9",
+    "muted": "#94A3B8",
+    "accent": "#22D3EE",
+    "accent_secondary": "#FBBF24",
+    "caption_bg": "#050A14F2",
+    "caption_fg": "#FFFFFF"
+  },
+  "typography": {
+    "display": "Inter, DejaVu Sans, sans-serif",
+    "body": "Inter, DejaVu Sans, sans-serif",
+    "mono": "JetBrains Mono, DejaVu Sans Mono, monospace",
+    "hero_px": 108,
+    "title_px": 64,
+    "body_px": 34,
+    "caption_px": 40,
+    "min_body_px": 24,
+    "min_caption_px": 28,
+    "line_height": 1.22
+  },
+  "motion": {
+    "hook_max_sec": 2.5,
+    "beat_sec": { "min": 2.5, "max": 4.5 },
+    "end_card_min_sec": 2.0
+  },
+  "layout": {
+    "header_pct": [0, 18],
+    "stage_pct": [18, 80],
+    "caption_lane_pct": [82, 96],
+    "aspects": {
+      "16:9": { "width": 1920, "height": 1080, "stage_columns": 2, "media_width_pct": 46 },
+      "9:16": { "width": 1080, "height": 1920, "stage_columns": 1, "media_width_pct": 100 }
+    }
+  }
+}

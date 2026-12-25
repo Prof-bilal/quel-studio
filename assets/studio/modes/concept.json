@@ -1,0 +1,15 @@
+{
+  "id": "concept",
+  "aspect": ["16:9", "9:16"],
+  "min_sec": 30,
+  "max_sec": 120,
+  "max_beat_sec": 5.0,
+  "hook_max_sec": 2.0,
+  "audio_policy": "vo_sfx",
+  "caption_default": true,
+  "style_default": "editorial-concept",
+  "safe_zones": { "top_pct": 8, "bottom_pct": 14, "left_pct": 6, "right_pct": 6 },
+  "slot_skeleton": ["kinetic_headline_caption", "ken_burns_archival", "svg_flow_draw", "quote_pull", "kinetic_cta"],
+  "allowed_primitives": ["kinetic_headline_caption", "ken_burns_archival", "quote_pull", "svg_flow_draw", "stacked_deck", "mascot_beat", "kinetic_cta", "title_hook"],
+  "banned_primitives": ["yaml_code_card", "scorecard_5row"]
+}

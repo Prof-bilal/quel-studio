@@ -30,13 +30,7 @@ impl NanoBananaModel {
     }
 }
 
-#[derive(Debug, Clone)]
-pub struct NanoBananaResult {
-    pub path: PathBuf,
-    pub model: String,
-    pub caption: Option<String>,
-    pub bytes_written: usize,
-}
+pub use crate::studio::NanoBananaResult;
 
 /// Resolve a Gemini API key from env (`GEMINI_API_KEY` or `GOOGLE_API_KEY`).
 pub fn resolve_gemini_api_key() -> Option<String> {
@@ -207,6 +201,7 @@ pub async fn generate_nano_banana_image(
         model: model.api_id().to_string(),
         caption,
         bytes_written: bytes.len(),
+        review: None,
     })
 }
 
@@ -287,6 +282,7 @@ pub async fn generate_pollinations_flux_image(
         model: "pollinations/flux ($0 no-key)".into(),
         caption: Some("Generated via Pollinations.ai FLUX ($0, zero API key)".into()),
         bytes_written: bytes.len(),
+        review: None,
     })
 }
 
@@ -349,6 +345,7 @@ pub async fn generate_huggingface_flux_image_with_token(
         model: "huggingface/FLUX.1-schnell ($0 free)".into(),
         caption: Some("Generated via Hugging Face FLUX.1-schnell".into()),
         bytes_written: bytes.len(),
+        review: None,
     })
 }
 
@@ -451,6 +448,7 @@ pub async fn generate_cloudflare_flux_image_with_creds(
         model: "cloudflare/flux-1-schnell ($0 free)".into(),
         caption: Some("Generated via Cloudflare Workers AI FLUX.1-schnell".into()),
         bytes_written: bytes.len(),
+        review: None,
     })
 }
 
@@ -514,6 +512,7 @@ pub async fn generate_agnes_image_with_key(
         model: format!("agnes-ai/{model_id}"),
         caption: Some(format!("Generated via Agnes AI ({model_id})")),
         bytes_written: bytes.len(),
+        review: None,
     })
 }
 

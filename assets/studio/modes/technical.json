@@ -1,0 +1,15 @@
+{
+  "id": "technical",
+  "aspect": ["16:9"],
+  "min_sec": 45,
+  "max_sec": 90,
+  "max_beat_sec": 6.0,
+  "hook_max_sec": 2.5,
+  "audio_policy": "vo",
+  "caption_default": true,
+  "style_default": "swiss-mono",
+  "safe_zones": { "top_pct": 6, "bottom_pct": 16, "left_pct": 5, "right_pct": 5 },
+  "slot_skeleton": ["title_hook", "captured_video_zoom", "boundary_matrix", "yaml_code_card", "scorecard_5row", "kinetic_cta"],
+  "allowed_primitives": ["title_hook", "captured_video_zoom", "captured_ui_zoom", "boundary_matrix", "yaml_code_card", "scorecard_5row", "live_tui_mockup", "product_diagram", "step_flow_diagram", "kinetic_cta"],
+  "banned_primitives": ["editorial_art", "stock_photo", "saas_card"]
+}

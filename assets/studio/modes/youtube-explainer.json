@@ -1,0 +1,15 @@
+{
+  "id": "youtube-explainer",
+  "aspect": ["16:9"],
+  "min_sec": 90,
+  "max_sec": 240,
+  "max_beat_sec": 8.0,
+  "hook_max_sec": 4.0,
+  "audio_policy": "vo",
+  "caption_default": true,
+  "style_default": "editorial-warm",
+  "safe_zones": { "top_pct": 6, "bottom_pct": 16, "left_pct": 5, "right_pct": 5 },
+  "slot_skeleton": ["title_hook", "presenter_with_side_callouts", "compare_split_card", "step_flow_diagram", "spotlight_card_row", "captured_video_zoom", "kinetic_cta"],
+  "allowed_primitives": ["title_hook", "presenter_with_side_callouts", "compare_split_card", "step_flow_diagram", "spotlight_card_row", "captured_video_zoom", "captured_ui_zoom", "metric_chart", "product_diagram", "kinetic_cta"],
+  "banned_primitives": ["stock_photo"]
+}

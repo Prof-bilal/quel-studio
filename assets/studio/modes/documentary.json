@@ -1,0 +1,15 @@
+{
+  "id": "documentary",
+  "aspect": ["16:9"],
+  "min_sec": 60,
+  "max_sec": 180,
+  "max_beat_sec": 9.0,
+  "hook_max_sec": 4.0,
+  "audio_policy": "vo",
+  "caption_default": true,
+  "style_default": "editorial-cinema",
+  "safe_zones": { "top_pct": 7, "bottom_pct": 16, "left_pct": 6, "right_pct": 6 },
+  "slot_skeleton": ["title_hook", "captured_video_zoom", "step_flow_diagram", "captured_ui_zoom", "product_diagram", "kinetic_cta"],
+  "allowed_primitives": ["title_hook", "captured_video_zoom", "captured_ui_zoom", "step_flow_diagram", "product_diagram", "metric_chart", "kinetic_cta"],
+  "banned_primitives": ["saas_card", "callout_pills", "spotlight_card_row"]
+}

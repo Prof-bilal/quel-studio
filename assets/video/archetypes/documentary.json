@@ -1,0 +1,41 @@
+{
+  "id": "documentary",
+  "label": "Documentary",
+  "description": "Editorial typography, full-bleed still plates, chapter cards and lower thirds.",
+  "palette": {
+    "background": "#0C0B0A",
+    "surface": "#191613",
+    "primary": "#F5F0E8",
+    "muted": "#B8AA98",
+    "accent": "#D97706",
+    "accent_secondary": "#93C5FD",
+    "caption_bg": "#0C0B0AF2",
+    "caption_fg": "#FFFDF8"
+  },
+  "typography": {
+    "display": "Georgia, DejaVu Serif, serif",
+    "body": "Inter, DejaVu Sans, sans-serif",
+    "mono": "JetBrains Mono, DejaVu Sans Mono, monospace",
+    "hero_px": 104,
+    "title_px": 66,
+    "body_px": 32,
+    "caption_px": 38,
+    "min_body_px": 24,
+    "min_caption_px": 28,
+    "line_height": 1.28
+  },
+  "motion": {
+    "hook_max_sec": 3.0,
+    "beat_sec": { "min": 3.0, "max": 6.0 },
+    "end_card_min_sec": 2.0
+  },
+  "layout": {
+    "header_pct": [0, 18],
+    "stage_pct": [18, 80],
+    "caption_lane_pct": [82, 96],
+    "aspects": {
+      "16:9": { "width": 1920, "height": 1080, "stage_columns": 2, "media_width_pct": 50 },
+      "9:16": { "width": 1080, "height": 1920, "stage_columns": 1, "media_width_pct": 100 }
+    }
+  }
+}

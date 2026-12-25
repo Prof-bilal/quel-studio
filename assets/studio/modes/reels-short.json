@@ -1,0 +1,15 @@
+{
+  "id": "reels-short",
+  "aspect": ["9:16"],
+  "min_sec": 20,
+  "max_sec": 45,
+  "max_beat_sec": 4.0,
+  "hook_max_sec": 2.8,
+  "audio_policy": "vo_sfx",
+  "caption_default": true,
+  "style_default": "swiss-mono",
+  "safe_zones": { "top_pct": 8, "bottom_pct": 22, "left_pct": 6, "right_pct": 15 },
+  "slot_skeleton": ["title_hook", "captured_video_zoom", "compare_split_card", "metric_chart", "kinetic_cta"],
+  "allowed_primitives": ["title_hook", "captured_video_zoom", "captured_ui_zoom", "compare_split_card", "spotlight_card_row", "metric_chart", "kinetic_cta"],
+  "banned_primitives": ["yaml_code_card", "scorecard_5row", "editorial_art"]
+}

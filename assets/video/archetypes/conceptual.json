@@ -1,0 +1,41 @@
+{
+  "id": "conceptual",
+  "label": "Conceptual",
+  "description": "Calm 4–6s beats, one minimal metaphor per scene, generous whitespace.",
+  "palette": {
+    "background": "#0B1020",
+    "surface": "#131A2C",
+    "primary": "#F8FAFC",
+    "muted": "#A8B3C7",
+    "accent": "#38BDF8",
+    "accent_secondary": "#A78BFA",
+    "caption_bg": "#0B1020F2",
+    "caption_fg": "#FFFFFF"
+  },
+  "typography": {
+    "display": "Inter, DejaVu Sans, sans-serif",
+    "body": "Inter, DejaVu Sans, sans-serif",
+    "mono": "JetBrains Mono, DejaVu Sans Mono, monospace",
+    "hero_px": 112,
+    "title_px": 68,
+    "body_px": 34,
+    "caption_px": 40,
+    "min_body_px": 24,
+    "min_caption_px": 28,
+    "line_height": 1.2
+  },
+  "motion": {
+    "hook_max_sec": 3.0,
+    "beat_sec": { "min": 4.0, "max": 6.0 },
+    "end_card_min_sec": 2.0
+  },
+  "layout": {
+    "header_pct": [0, 18],
+    "stage_pct": [18, 80],
+    "caption_lane_pct": [82, 96],
+    "aspects": {
+      "16:9": { "width": 1920, "height": 1080, "stage_columns": 2, "media_width_pct": 44 },
+      "9:16": { "width": 1080, "height": 1920, "stage_columns": 1, "media_width_pct": 100 }
+    }
+  }
+}

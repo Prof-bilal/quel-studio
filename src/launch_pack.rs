@@ -148,7 +148,7 @@ async fn run_image(
 }
 
 fn artifact(
-    res: &crate::studio::gemini_image::NanoBananaResult,
+    res: &crate::studio::NanoBananaResult,
     kind: &str,
     title: &str,
     out_dir: &Path,

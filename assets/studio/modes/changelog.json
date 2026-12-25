@@ -1,0 +1,16 @@
+{
+  "id": "changelog",
+  "aspect": ["16:9", "1:1"],
+  "min_sec": 15,
+  "max_sec": 25,
+  "max_beat_sec": 3.5,
+  "hook_max_sec": 2.5,
+  "audio_policy": "vo_sfx",
+  "caption_default": true,
+  "style_default": "swiss-mono",
+  "max_features": 3,
+  "safe_zones": { "top_pct": 6, "bottom_pct": 16, "left_pct": 5, "right_pct": 5 },
+  "slot_skeleton": ["title_hook", "spotlight_card_row", "captured_video_zoom", "kinetic_cta"],
+  "allowed_primitives": ["title_hook", "spotlight_card_row", "captured_video_zoom", "captured_ui_zoom", "compare_split_card", "metric_chart", "kinetic_cta"],
+  "banned_primitives": ["editorial_art", "stock_photo", "yaml_code_card"]
+}
